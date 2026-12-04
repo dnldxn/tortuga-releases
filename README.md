@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="media/sailing.jpg" width="100%" alt="A pirate War Galleon sailing past the Tortuga waterfront, with French ships at anchor nearby">
+  <img src="media/sailing.jpg" width="100%" alt="A War Galleon under sail off Tortuga, with palms and the harbour waterfront beyond its masts">
 </p>
 
 ## Overview
@@ -35,22 +35,20 @@ The game is built in Godot 4.7 by a solo developer with AI assistance. The sourc
 
 ## Latest additions
 
-[**v0.49**](https://github.com/dnldxn/tortuga-releases/releases/tag/v0.49) caps a big run of updates since v0.42 that brought the Caribbean to life:
+[**v0.50**](https://github.com/dnldxn/tortuga-releases/releases/tag/v0.50) brings the fight onto the deck and gives you three new reasons to leave port.
 
-- **Storm a harbour** — a new Practice harbour assault: pick a port size, trade broadsides with up to four shore batteries, silence their guns, then land and storm the quay for a duel with the commander.
-- **A living sea** — computer ships now fight each other across the map. Spot a battle by its column of smoke and gunfire, then help the victim, join the raiders or sail on. Sunken ships leave floating wreckage with cargo and survivors for the first captain to reach it.
-- **True tavern news** — taverns report who sank or took whom and where, and where a well-laden pirate was last seen.
-- **Hail passing ships** — ask a captain where they are bound, add their prices to your price book and pick up jobs at sea.
-- **Sharper swordplay** — learn each opponent’s rhythm, break guards with heavy strikes and win the upper hand to help your crew in the boarding fight.
-- **Smarter, bolder captains** — escort jobs face pirate raids, navy allies fight beside you, and computer captains plan better, stand their ground more often and visibly flee when beaten.
-- **Better-looking ships and seas** — shadows, warmer timber and more depth, plus working boats, wildlife and lookout calls along the coast.
+- **Deck Brawl.** Choose **Practice → Deck Brawl** to lead your crew across the gangways. Draw your cutlass or take aim with your flintlock while musketeers fire from the raised decks. If your captain runs out of lives, you can follow the crew as they finish the fight.
+- **Bring Her Home.** Track down a stolen sloop. You need to board her and send her back to port with a prize crew. The more hull she has left, the better the recovery fee.
+- **The Windward Wager.** Stake ten gold, race two packet boats around three headlands in any order, then sprint back to the offshore line.
+- **The Prisoner Exchange.** Meet the exchange boat, inspect the evidence and question the gaoler and interpreter. Decide whether to hand over your passenger, challenge the other prisoner's identity or sail away.
+- **Naval battles.** A broadside throws up smoke, spray and splinters. Ships and cannonballs move more slowly in battle, giving you time to read the other captain’s turn and line up your next volley.
 
 ## What you can do today
 
 | | |
 |---|---|
 | **Sail & explore** | A 3D Caribbean with wind and tacking, 40 ports across four nations, and a zoomable chart that reveals coasts, landmarks and settlements as you explore. Hail passing ships, watch working boats and wildlife along the coast, and visit the hand-made Havana and Tortuga waterfronts. |
-| **Fight** | Naval battles with eight hull types and round, chain and grape shot. Line up your broadsides, outmanoeuvre enemy captains, board for a 3D sword duel, or escape a losing fight and risk pursuit. Join fights between computer ships, and practise assaulting a fortified harbour. |
+| **Fight** | Naval battles with eight hull types and round, chain and grape shot. Line up your broadsides, outmanoeuvre enemy captains, board for a 3D sword duel, or escape a losing fight and risk pursuit. Join fights between computer ships. In Practice, try a fortified harbour assault or lead a crew in Deck Brawl. |
 | **Trade & plunder** | Buy low and sell high across port markets with a price book, capture prizes, keep ships as escorts, guard convoys from raiders, salvage wreckage, intercept the Spanish treasure fleet and hunt named rivals in their home waters. |
 | **Go ashore** | Land a party, follow treasure maps and dig up buried gold. Gather provisions at supply stops, salvage cargo, search camps, rescue castaways and pick up bottles with map scraps. |
 | **Run a crew** | Hire in taverns, keep your crew fed and paid, manage morale and wages, and inspect your hold and fleet from the captain’s quarters at sea. Repair, refit and store spare ships in port. |
@@ -59,40 +57,45 @@ The game is built in Godot 4.7 by a solo developer with AI assistance. The sourc
 
 ## Screenshots
 
-Captured in-game on macOS using staged campaign and battle scenes.
+These scenes were staged in the development build on macOS. The player commands a War Galleon throughout. The screenshots preview the updated ship artwork.
 
 <table>
   <tr>
-    <td width="50%"><img src="media/battle.jpg" alt="A War Galleon and an enemy frigate exchanging broadsides, with cannonball trails crossing between them"><br><sub>Trade broadsides with an enemy frigate.</sub></td>
-    <td width="50%"><img src="media/harbour.jpg" alt="A War Galleon firing on a shore battery during a harbour assault, with hits sparking on the fort and return fire striking the ship"><br><sub>Silence the shore batteries in a harbour assault.</sub></td>
+    <td width="50%"><img src="media/battle-close.jpg" alt="The War Galleon and a frigate exchanging cannon fire at close zoom"><br><sub>Catch a frigate in a broadside exchange, one zoom notch below maximum.</sub></td>
+    <td width="50%"><img src="media/battle.jpg" alt="An overhead view of the War Galleon and the frigate, with shot crossing the water between them"><br><sub>Read the same exchange from above as both volleys cross the water.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/duel.jpg" alt="The captain swings a heavy cutlass stroke during a boarding duel while the crews fight behind, with the upper-hand meter in your favour"><br><sub>Win the upper hand in a boarding duel.</sub></td>
-    <td width="50%"><img src="media/sea-fight.jpg" alt="A War Galleon approaching a pirate attack on a merchant off Havana, marked by a red battle ring and a column of smoke"><br><sub>Stumble on a pirate raid and decide whose side you are on.</sub></td>
+    <td width="50%"><img src="media/harbour.jpg" alt="The War Galleon under fire from batteries on a fortified shoreline"><br><sub>Trade fire with the fort before storming the quay.</sub></td>
+    <td width="50%"><img src="media/duel.jpg" alt="Two captains fighting with cutlasses while the boarding crews clash behind them"><br><sub>Cross swords with the frigate’s captain while the crews fight behind you.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/hail.jpg" alt="A War Galleon hailing a Spanish merchant, which answers with its cargo, destination and a sugar price"><br><sub>Hail a passing merchant for news and prices.</sub></td>
-    <td width="50%"><img src="media/havana.jpg" alt="A War Galleon off Havana’s waterfront, with a Spanish merchant leaving port"><br><sub>Visit Havana’s hand-made waterfront.</sub></td>
+    <td width="50%"><img src="media/sea-fight.jpg" alt="The War Galleon sailing toward two ships already fighting off Havana"><br><sub>A pirate has caught a merchant off Havana. Sail closer to join the fight.</sub></td>
+    <td width="50%"><img src="media/hail.jpg" alt="The War Galleon hailing a passing merchant at sea"><br><sub>Hail a passing merchant for news and a price to add to your book.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/ashore.jpg" alt="A landing party at a turtle beach supply stop, with the War Galleon anchored offshore"><br><sub>Go ashore to provision your ship.</sub></td>
-    <td width="50%"><img src="media/story.jpg" alt="A personal story chapter on an aged parchment scroll"><br><sub>Follow your captain’s tale, chapter by chapter.</sub></td>
+    <td width="50%"><img src="media/havana.jpg" alt="The War Galleon off Havana, with ships gathered along the waterfront"><br><sub>Pick your way through the traffic off Havana.</sub></td>
+    <td width="50%"><img src="media/ashore.jpg" alt="A landing party at a turtle beach with the War Galleon anchored offshore"><br><sub>Leave the War Galleon at anchor and take a party ashore for provisions.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/market.jpg" alt="The port market showing goods and buy and sell prices"><br><sub>Trade goods and keep the hold stocked.</sub></td>
+    <td width="50%"><img src="media/jobs.jpg" alt="The Windward Wager on the Tortuga jobs board, with its course map and stakes"><br><sub>Study the three headlands before putting your gold on the race.</sub></td>
+    <td width="50%"><img src="media/wager.jpg" alt="The War Galleon rounding a headland off Tortuga during the Windward Wager"><br><sub>With all three headlands rounded, turn for the finish off Tortuga.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/market.jpg" alt="The Tortuga market showing local prices and supplies in the War Galleon’s hold"><br><sub>Stock the hold with food or spend your gold on a piece of a treasure map.</sub></td>
+    <td width="50%"><img src="media/story.jpg" alt="An open parchment chapter about the captain who took your father’s ship"><br><sub>A broken seal and a familiar name start a hunt of your own.</sub></td>
   </tr>
 </table>
 
 ## Download
 
-Grab the latest build from [Releases](https://github.com/dnldxn/tortuga-releases/releases/latest), unpack it and run it. The v0.49 full downloads are about **80–100 MiB**, including the engine.
+Grab the latest build from [Releases](https://github.com/dnldxn/tortuga-releases/releases/latest), unpack it and run it. The v0.50 desktop downloads include the engine.
 
-| Platform | File |
-|---|---|
-| Windows | `Tortuga-0.N-windows.zip` |
-| macOS | `Tortuga-0.N-macos.zip` |
-| Linux (x86_64) | `Tortuga-0.N-linux.tar.gz` |
-| Dedicated server (linux-arm64) | `tortuga-server-linux-arm64.tar.gz` (+ `.sha256`) |
+| Platform | File | Download |
+|---|---|---:|
+| Windows | [Tortuga-0.50-windows.zip](https://github.com/dnldxn/tortuga-releases/releases/download/v0.50/Tortuga-0.50-windows.zip) | 100 MiB |
+| macOS | [Tortuga-0.50-macos.zip](https://github.com/dnldxn/tortuga-releases/releases/download/v0.50/Tortuga-0.50-macos.zip) | 112 MiB |
+| Linux (x86_64) | [Tortuga-0.50-linux.tar.gz](https://github.com/dnldxn/tortuga-releases/releases/download/v0.50/Tortuga-0.50-linux.tar.gz) | 97 MiB |
+| Dedicated server (linux-arm64) | [tortuga-server-linux-arm64.tar.gz](https://github.com/dnldxn/tortuga-releases/releases/download/v0.50/tortuga-server-linux-arm64.tar.gz) | 13 MiB |
 
 On Linux, unpack the archive into the folder where you want to keep the game, then run `bash install-desktop.sh` to add Tortuga and its icon to your applications menu. Run the installer again if you move that folder.
 
